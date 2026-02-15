@@ -1,4 +1,4 @@
-## Hi there 👋 I'm a
+## Hi there 👋 My name is Egor. I'm a
 
 # Java Backend Developer
 
